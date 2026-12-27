@@ -1,4 +1,4 @@
-# AI-Powered Customer Support Platform
+# SupportTriage-AI-Java — AI Customer Support Triage & Guardrail Platform
 
 Full-stack customer support triage and escalation platform built with **Java 17, Spring Boot 3, Spring Security (JWT), Spring Data JPA, Redis, PostgreSQL, Gemini/Claude LLM Triage, and React + TypeScript**.
 
